@@ -1,6 +1,6 @@
-import { PageSkeleton } from "@/components/app/page-skeleton";
+import { HomeSkeleton } from "@/components/app/skeletons";
 
-/** Se muestra al instante al cambiar de pestaña, mientras llegan los datos. */
+/** Esqueleto de carga · Al cambiar de pestaña (cualquier pantalla con barra inferior sin esqueleto propio). */
 export default function Loading() {
-  return <PageSkeleton variant="home" />;
+  return <HomeSkeleton />;
 }
