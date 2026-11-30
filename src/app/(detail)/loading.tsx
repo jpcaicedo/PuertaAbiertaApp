@@ -1,6 +1,6 @@
-import { PageSkeleton } from "@/components/app/page-skeleton";
+import { DetailSkeleton } from "@/components/app/skeletons";
 
-/** Se muestra al instante al abrir un detalle, mientras llegan los datos. */
+/** Esqueleto de carga · Al abrir un detalle sin esqueleto propio. */
 export default function Loading() {
-  return <PageSkeleton variant="detail" />;
+  return <DetailSkeleton />;
 }
